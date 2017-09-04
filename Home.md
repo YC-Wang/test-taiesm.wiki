@@ -35,8 +35,10 @@ STEP VI: modify env_run.xml
 
 
 STEP V : Change the path and file names of initial and boundary dataset from default ones to TAMIP ones
+         using user_nl_cam, user_nl_clm, user_nl_cice
+Examples can be found in the directory.
 --------------
-CAM : Buildconf/cam.buildnml.csh
+CAM : user_nl_cam
 --------------
 <<ALPS>>
 ncdata         = '/work/j07ycw00/data_TAMIP/FA_2009-06-30-64800.cam2.i.2009-07-01-00000.nc'
